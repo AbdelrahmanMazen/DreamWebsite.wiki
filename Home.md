@@ -15,3 +15,10 @@ Here is the graphical outline of the Sign Up Page :
 Here is the graphical outline of the Sign In Page : 
 
 ![Untitled-122 copy](https://github.com/user-attachments/assets/e1f346f9-cfa5-4d62-b083-7707f432571f)
+Here is the graphical outline of the Courses Page : 
+
+![Untitled-122 copy2 copy44 copy](https://github.com/user-attachments/assets/71f5eab7-b502-4236-91dc-faef88a7a1d6)
+
+
+
+
