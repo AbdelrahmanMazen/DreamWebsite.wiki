@@ -19,6 +19,10 @@ Here is the graphical outline of the Courses Page :
 
 ![Untitled-122 copy2 copy44 copy](https://github.com/user-attachments/assets/71f5eab7-b502-4236-91dc-faef88a7a1d6)
 
+Here is the graphical outline of the Content Page :
+
+ 
+![View copy55](https://github.com/user-attachments/assets/6001b0b0-0f31-448c-bd03-a146784bfbf0)
 
 
 
