@@ -8,4 +8,10 @@ Here is the graphical outline of the Home Page :
 ![Untitled-1 copy](https://github.com/user-attachments/assets/5c814be9-cdfa-463e-a978-3dce358fd48b)
 
 
+Here is the graphical outline of the Sign Up Page : 
 
+![Untitled-122 copy2 copy](https://github.com/user-attachments/assets/38cf0297-613d-4502-a51d-1d6ae7ef2a67)
+
+Here is the graphical outline of the Sign In Page : 
+
+![Untitled-122 copy](https://github.com/user-attachments/assets/e1f346f9-cfa5-4d62-b083-7707f432571f)
